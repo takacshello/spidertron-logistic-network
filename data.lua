@@ -1,0 +1,3 @@
+-- Prototype definitions (runs at game load, before any world exists).
+-- Add new prototypes here. See https://lua-api.factorio.com/latest/
+-- Example: table.deepcopy(data.raw["spider-vehicle"]["spidertron"]) to base a variant on the vanilla spidertron.

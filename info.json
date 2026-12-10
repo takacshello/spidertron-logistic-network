@@ -1,0 +1,12 @@
+{
+  "name": "spidertron-logistic-network",
+  "version": "0.1.0",
+  "title": "Spidertron Logistic Network",
+  "author": "takacshello",
+  "homepage": "https://github.com/takacshello/spidertron-logistic-network",
+  "description": "Spidertron-based logistic network for Factorio 2.1.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}

@@ -1,0 +1,8 @@
+# Packaged mod zips
+*.zip
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
